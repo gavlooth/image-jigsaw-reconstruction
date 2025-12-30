@@ -1,0 +1,14 @@
+# Core dependencies
+numpy>=1.21.0
+scipy>=1.7.0
+Pillow>=9.0.0
+
+# Optional: For deep learning features
+# Uncomment these lines if you want to use deep CNN descriptors
+# torch>=1.9.0
+# torchvision>=0.10.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# black>=22.0.0
+# mypy>=0.950
